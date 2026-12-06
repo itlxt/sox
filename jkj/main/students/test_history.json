@@ -42,6 +42,16 @@
           "lastAttemptDate" : "2026-12-06T14:26:00Z",
           "segmentNumber" : 2,
           "totalQuestions" : 25
+        },
+        "3.1_5" : {
+          "attemptCount" : 1,
+          "bestPercentage" : 69.23076923076923,
+          "bestScore" : 9,
+          "bestXP" : 18,
+          "chapterId" : "3.1",
+          "lastAttemptDate" : "2026-12-06T14:34:11Z",
+          "segmentNumber" : 5,
+          "totalQuestions" : 13
         }
       },
       "studentID" : "1146792027HUMD03"
