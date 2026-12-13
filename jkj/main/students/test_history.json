@@ -43,6 +43,16 @@
           "segmentNumber" : 1,
           "totalQuestions" : 25
         },
+        "1_2" : {
+          "attemptCount" : 1,
+          "bestPercentage" : 92,
+          "bestScore" : 23,
+          "bestXP" : 61,
+          "chapterId" : "1",
+          "lastAttemptDate" : "2026-12-13T13:07:59Z",
+          "segmentNumber" : 2,
+          "totalQuestions" : 25
+        },
         "3.1_2" : {
           "attemptCount" : 1,
           "bestPercentage" : 76,
