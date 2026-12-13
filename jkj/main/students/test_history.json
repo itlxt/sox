@@ -33,6 +33,16 @@
 
       },
       "chapterTests" : {
+        "1_1" : {
+          "attemptCount" : 1,
+          "bestPercentage" : 88,
+          "bestScore" : 22,
+          "bestXP" : 59,
+          "chapterId" : "1",
+          "lastAttemptDate" : "2026-12-13T12:58:50Z",
+          "segmentNumber" : 1,
+          "totalQuestions" : 25
+        },
         "3.1_2" : {
           "attemptCount" : 1,
           "bestPercentage" : 76,
